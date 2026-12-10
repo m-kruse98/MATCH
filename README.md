@@ -69,14 +69,23 @@ Training it on an **MVTec-style** data set also works, by choosing one of its cl
 python train.py --data_path hazelnut
 ```
 
-## Cite this work (ECCV-style bibtex is pending...)
+## Cite this work
 
 ```
-@article{kruse2026match,
-  title={MATCH: Flow Matching for Multi-View Anomaly Detection},
-  author={Kruse, Mathis and Schween, Melissa and Rosenhahn, Bodo},
-  journal={arXiv preprint arXiv:2606.24375},
-  year={2026}
+@inproceedings{kruse2026match,
+  author       = {Mathis Kruse and
+                  Melissa Schween and
+                  Bodo Rosenhahn},
+  title        = {{MATCH:} Flow Matching for Multi-view Anomaly Detection},
+  booktitle    = {Computer Vision - {ECCV} 2026 - 19th European Conference, Malm{\"{o}},
+                  Sweden, September 8-12, 2026, Proceedings, Part {LXVIII}},
+  series       = {Lecture Notes in Computer Science},
+  volume       = {17068},
+  pages        = {279--299},
+  publisher    = {Springer},
+  year         = {2026},
+  url          = {https://doi.org/10.1007/978-3-032-37152-2\_16},
+  doi          = {10.1007/978-3-032-37152-2\_16},
 }
 ```
 

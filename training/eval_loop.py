@@ -160,7 +160,7 @@ def eval_anomaly(
                     lists_to_samplewise].to(device)
             else:
                 conditioning = data["camera"].to(device)
-                conditioning = torch.randint_like(conditioning, 5)
+                # conditioning = torch.randint_like(conditioning, 5)
 
         time_grid = torch.tensor([1.0, 0.0], device=device)
         step_size_tensor = torch.tensor([step_size]).to(device=device)

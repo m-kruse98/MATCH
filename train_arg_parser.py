@@ -96,13 +96,13 @@ def get_args_parser():
     )
     parser.add_argument(
         "--ode_method",
-        default="midpoint",
+        default="euler",
         choices=list(SOLVERS.keys()) + ["edm_heun"],
         help="ODE solver used to generate samples.",
     )
     parser.add_argument(
         "--ode_options",
-        default='{"step_size": 0.01}',
+        default='{"step_size": 0.2}',
         type=json.loads,
         help="ODE solver options. Eg. the midpoint solver requires step-size, dopri5 has no options to set.",
     )
